@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>SaturnVoyager</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body onload="init()">
+    <audio src="Escape.mp3" id="bgm" loop="loop"></audio>
+
+    <canvas id="space" width="800" height="800"></canvas>
+
+    <img id="START" src="image/start.png" onclick="go()">
+
+    <img id="rockImg" src="image/rock.png" style="display:none">
+    <img id="scope" src="image/scope.png" style="display:none">
+
+    <!-- 背景画像 -->
+    <img id="bg1" src="image/space1.png" style="display:none">
+    <img id="bg2" src="image/space2.png" style="display:none">
+    <img id="bg3" src="image/space3.png" style="display:none">
+
+    <script src="src/script.js"></script>
+  </body>
+</html>

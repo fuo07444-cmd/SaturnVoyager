@@ -1,0 +1,11 @@
+#space {
+  width: 800px;
+  height: 800px;
+  touch-action: none;
+}
+
+#START {
+  position: absolute;
+  left: 200px;
+  top: 200px;
+}
